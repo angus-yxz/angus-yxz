@@ -1,1 +1,1 @@
-Hi, this is a personal account for school-related work.
+Just a throwaway account for school. I do all my real work over at https://github.com/not-sekiun/
